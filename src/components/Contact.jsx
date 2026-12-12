@@ -20,7 +20,7 @@ const Contact = () => {
 
     emailjs
       .sendForm(
-        'service_hibp69i',
+        'service_zktxt1c',
         'template_58yyjjk',
         e.target,
         '7B5r4TPMOObO-RCYw'
