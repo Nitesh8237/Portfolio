@@ -15,7 +15,7 @@ const Footer = () => {
         {/* Centered Text */}
         <div className='col-12 col-md-4 text-center mb-2 mb-md-0'>
           <p className='mb-0 text-wrap fs-4'>
-            Copyright &copy; 2025 {personalData.name} | All Rights Reserved
+            Copyright &copy; 2026 {personalData.name} | All Rights Reserved
           </p>
         </div>
 
